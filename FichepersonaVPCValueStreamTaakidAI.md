@@ -1,4 +1,4 @@
-# Projet Entrepreneurial – TaakidAI · Séance 2
+# Projet Entrepreneurial – TaakidAI
 
 **Livrables :** 1. Fiches persona · 2. Value Proposition Canvas · 3. Value Stream
 
