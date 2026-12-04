@@ -1,6 +1,6 @@
 # Projet Entrepreneurial – TaakidAI · Séance 3
 
-**Livrables :** 1. Story mapping · 2. Macro estimation en story points · 3. Product backlog priorisé
+**Livrables :** 1. Story mapping · 2. Macro estimation en story points · 3. Product backlog priorisé · 4. Objectifs et résultats clés (OKR)
 
 Personas de référence (voir Séance 2) : **Yassine**, e-commerçant COD (client principal) et **Salma**, responsable confirmation (utilisatrice).
 
@@ -128,3 +128,56 @@ Les 22 user stories sont classées par rang : d'abord les Must have dans l'ordre
 3. Rédiger le script de confirmation et les réponses aux objections courantes.
 4. Programmer l'appel dans les 5 minutes et gérer les erreurs (numéro invalide, ligne occupée).
 5. Enregistrer le résultat de l'appel et tester sur 50 commandes réelles.
+
+---
+
+## Livrable 4 : Objectifs et résultats clés (OKR)
+
+Les OKR relient le backlog à l'impact attendu : chaque initiative du story mapping sert au moins un objectif, et chaque objectif est mesuré par des résultats clés chiffrés. Période : T1 2027 (janvier à mars 2027). Le tableau de suivi complet est dans le fichier Excel *Séance 3 - OKR - TaakidAI.xlsx*.
+
+### Objectif 1 : Permettre aux e-commerçants COD de confirmer leurs commandes sans équipe dédiée
+
+| Code | Résultat clé | Type de métrique | Valeur initiale | Valeur cible | Valeur actuelle | Porteur | Confiance /5 | Jalon | Avancement | Commentaire / action |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | Part des commandes appelées par l'IA en moins de 5 minutes | % | 10 % | 90 % | 65 % | Équipe produit | 4 | 28/02/2027 | 69 % | Optimiser la file d'appels aux heures de pointe |
+| 12 | Taux de confirmation des commandes reçues | % | 55 % | 70 % | 62 % | Département Opérations | 3 | 31/03/2027 | 47 % | Améliorer le script sur les objections prix |
+| 13 | Appels traités par l'IA sans transfert à un humain | % | 0 % | 80 % | 68 % | Équipe produit | 3 | 31/03/2027 | 85 % | Enrichir le vocabulaire darija (villes, quartiers) |
+| 14 | Délai moyen entre commande et expédition | Chiffre (heures) | 24 | 6 | 12 | Département Opérations | 4 | 15/03/2027 | 67 % | Activer l'envoi automatique au livreur (US6.1) |
+
+Avancement moyen de l'objectif 1 : **67 %**
+
+### Objectif 2 : Réduire les pertes liées aux refus à la livraison chez les marchands pilotes
+
+| Code | Résultat clé | Type de métrique | Valeur initiale | Valeur cible | Valeur actuelle | Porteur | Confiance /5 | Jalon | Avancement | Commentaire / action |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 | Taux de refus à la livraison | % | 35 % | 20 % | 28 % | Département Opérations | 3 | 31/03/2027 | 47 % | Signaler les adresses incomplètes pendant l'appel |
+| 22 | Commandes injoignables récupérées grâce aux relances | % | 0 % | 40 % | 25 % | Département Service client | 3 | 28/02/2027 | 63 % | Ajouter la relance WhatsApp (US3.2) |
+| 23 | Coût par commande encaissée | Chiffre (DH) | 45 | 30 | 38 | Département Finance | 2 | 31/03/2027 | 47 % | Suivre les frais de retour par marchand |
+
+Avancement moyen de l'objectif 2 : **52 %**
+
+### Objectif 3 : Valider l'intérêt du marché auprès de marchands pilotes
+
+| Code | Résultat clé | Type de métrique | Valeur initiale | Valeur cible | Valeur actuelle | Porteur | Confiance /5 | Jalon | Avancement | Commentaire / action |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 31 | Marchands pilotes actifs sur la plateforme | Chiffre (marchands) | 0 | 10 | 4 | Département Marketing | 4 | 15/02/2027 | 40 % | Prospecter dans les groupes d'e-commerçants YouCan |
+| 32 | Marchands pilotes passés à l'abonnement payant | % | 0 % | 50 % | 25 % | Département Finance | 3 | 31/03/2027 | 50 % | Proposer une offre de lancement à -30 % |
+| 33 | Score de recommandation des marchands (NPS) | Chiffre (points) | 0 | 40 | 30 | Département Service client | 3 | 31/03/2027 | 75 % | Appeler chaque pilote après 2 semaines d'usage |
+
+Avancement moyen de l'objectif 3 : **55 %**
+
+### Suivi des initiatives
+
+| Initiative | Epics du backlog | OKR lié | Porteur | Statut | Jalon | Avancement |
+| --- | --- | --- | --- | --- | --- | --- |
+| I1. Réduire les refus COD par une confirmation rapide | E2 Confirmation par appel IA · E3 Relances | Objectifs 1 et 2 | Équipe produit | En cours | 28/02/2027 | 60 % |
+| I2. Fiabiliser les opérations du marchand | E1 Connexion boutique · E5 Stock · E6 Livreur | Objectif 1 (KR 14) | Département Opérations | En cours | 15/03/2027 | 40 % |
+| I3. Ne perdre aucun prospect | E7 Chatbot WhatsApp / Instagram | Objectif 3 | Département Marketing | À démarrer | 31/03/2027 | 0 % |
+| I4. Superviser et piloter l'activité | E4 Supervision humaine · E8 Tableau de bord | Objectifs 2 et 3 | Département Service client | À démarrer | 31/03/2027 | 0 % |
+
+### Notes
+
+- Avancement = (valeur actuelle − valeur initiale) / (valeur cible − valeur initiale), borné entre 0 et 100 %. La formule fonctionne aussi pour un indicateur à faire baisser (délai, taux de refus, coût).
+- Niveau de confiance /5 : 1 = très peu probable, 5 = quasi certain d'atteindre la cible au jalon.
+- Les valeurs actuelles sont un point de suivi simulé à fin janvier 2027 pour illustrer le tableau, car le projet n'est pas encore lancé.
+- Valeur initiale du taux de refus : 30 à 40 % dans le e-commerce non alimentaire au Maroc ([Le360](https://fr.le360.ma/economie/e-commerce-marocain-pourquoi-le-paiement-a-la-livraison-resiste_GI6D4MDOZVBLZNGSR7A5Q67B3M/), oct. 2026). Les autres valeurs initiales sont des estimations.
