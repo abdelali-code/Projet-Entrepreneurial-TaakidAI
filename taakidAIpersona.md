@@ -1,6 +1,5 @@
 # Projet Entrepreneurial – TaakidAI
 
-Dec 4, 2026 · @Can You Générate Image
 
 ## Le projet en bref
 
