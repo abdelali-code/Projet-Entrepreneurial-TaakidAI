@@ -1,4 +1,4 @@
-# Projet Entrepreneurial – TaakidAI · Séance 3
+# Projet Entrepreneurial – TaakidAI
 
 **Livrables :** 1. Story mapping · 2. Macro estimation en story points · 3. Product backlog priorisé · 4. Objectifs et résultats clés (OKR)
 
