@@ -1,5 +1,6 @@
-# Projet Entrepreneurial – TaakidAI
+# Projet Entrepreneurial – TaakidAI · Séance 2
 
+**Livrables :** 1. Fiches persona · 2. Value Proposition Canvas · 3. Value Stream
 
 ## Le projet en bref
 
@@ -12,6 +13,8 @@ TaakidAI (de « تأكيد », confirmation) est un assistant IA pour les e-comm
 - Pour limiter les refus, beaucoup de marchands paient des équipes dédiées à la confirmation téléphonique, ce qui alourdit leurs coûts (même source).
 
 **Faisabilité technique :** l'appel vocal automatique en darija est déjà possible. Des acteurs comme [AtlasAI](https://atlasai.ma/en/solutions/ai-call-agents/) ou SAWT IA de [Sensei Prod](https://en.7news.ma/?p=14218) proposent des agents vocaux qui comprennent le darija, le français et l'arabe. TaakidAI s'appuie sur ce type de brique vocale et se différencie en couvrant toute la chaîne du marchand : confirmation, messages, prospects et stock dans un seul outil connecté à YouCan, Shopify ou un Google Sheet.
+
+---
 
 ## Livrable 1 : Fiches Persona
 
@@ -42,6 +45,8 @@ Deux personas : Yassine, le client principal qui achète TaakidAI, et Salma, l'u
 | Déclencheurs d'achat | Voir que l'IA traite les appels simples et lui laisse les cas complexes. Un tableau de bord qui montre ses résultats à la direction. Les pics de commandes (Ramadan, Black Friday). |
 
 **Citation clé :** « Si quelqu'un pouvait passer les appels simples à ma place, je pourrais enfin m'occuper des clients qui ont vraiment besoin de moi. »
+
+---
 
 ## Livrable 2 : Value Proposition Canvas
 
@@ -84,13 +89,27 @@ TaakidAI transforme une commande COD incertaine en commande confirmée, livrée 
 
 **Notre projet aide les e-commerçants marocains en paiement à la livraison qui souhaitent confirmer et livrer plus de commandes, en réduisant les refus, les messages sans réponse et le coût des équipes de confirmation, et en apportant une croissance sans embauche et une vision claire de leur activité, grâce à un agent IA qui appelle les clients en darija, répond aux messages et gère le stock automatiquement.**
 
+---
+
 ## Livrable 3 : Value Stream du traitement d'une commande COD
 
 Le processus analysé va de la commande du client jusqu'à l'expédition du colis. Sur environ 24 h de délai, le travail utile ne dure qu'une douzaine de minutes : le reste est de l'attente et de la ressaisie.
 
-&#91;embedded content: Value Stream commande COD · état actuel et état cible\]
+**Aujourd'hui : environ 24 h, deux étapes de gaspillage (marquées ⚠)**
 
-Les deux étapes en orange sont les principaux gaspillages ; TaakidAI les supprime en appelant le client tout de suite et en transmettant la commande automatiquement.
+```
+[Commande reçue] → [⚠ File d'attente] → [Appel manuel]     → [⚠ Saisie livreur] → [Expédition]
+     0 min            2 à 14 h            1 à 4 tentatives     double saisie        environ 24 h après
+```
+
+**Avec TaakidAI : tout est automatique jusqu'à la préparation du colis**
+
+```
+[Commande reçue] → [Appel IA]       → [Stock à jour] → [Envoi livreur] → [Expédition]
+     0 min           moins de 5 min     automatique      automatique       le jour même
+```
+
+TaakidAI supprime les deux gaspillages en appelant le client tout de suite et en transmettant la commande automatiquement.
 
 ### État actuel (avant)
 
